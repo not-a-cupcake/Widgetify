@@ -1,53 +1,55 @@
-<<<<<<< HEAD
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
-=======
-# Gradle files
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.war
+*.ear
+
+# Files for the Art / Dalvik VM
+*.bc
+
+# JVM / Gradle
 .gradle/
-build/
+**/build/
+!src/**/build/
+local.properties
 .kotlin/
 
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
+# IDE (IntelliJ / Android Studio)
 .idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+*.iml
+*.ipr
+*.iws
+.fleet/
+.vscode/
 
-# Keystore files
+# macOS / Windows / Linux junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*~
+
+# Signing / keystores (never commit keys or passwords)
 *.jks
 *.keystore
+*.p12
+*.key
+*.pepk
+*.cer
+*.der
+*.crt
+*.pem
+key.properties
+proguard/
+mapping.txt
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
->>>>>>> 906c314a2a3ea9e0eb6504929252e8d91f940299
+# Log files & temp
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+*.rej
